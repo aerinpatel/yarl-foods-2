@@ -3,6 +3,7 @@ import { Link, useNavigate } from "react-router-dom";
 import { FiUser, FiShoppingCart, FiChevronDown, FiMenu } from "react-icons/fi";
 import AnimatedSearchPlaceholder from "./AnimatedSearchPlaceholder";
 import LoginModal from "./LoginModal";
+import logoImage from "/logo.png";
 import { db } from "../firebase";
 import { collection, getDocs, doc, getDoc } from "firebase/firestore";
 import { CurrencyContext } from "./CurrencyContext";
@@ -177,9 +178,11 @@ const Header = ({ onMenuClick }) => {
           <div className="relative flex items-center justify-between h-20">
             {/* Left: brand text */}
             <div className="flex items-center">
+
               <Link to="/" className="flex items-center">
-                <span className="font-[Sinerva] tracking-wider text-2xl text-gray-900">
-                  YRAL FOODS
+                <img src={logoImage} alt="Yral Foods Logo" className="h-10 w-auto" />
+                <span className="font-['poppins'] ml-2 font-semibold text-2xl text-gray-900">
+                  Yral Foods
                 </span>
               </Link>
             </div>

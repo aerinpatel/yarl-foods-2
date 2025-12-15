@@ -165,7 +165,7 @@ const HomePage = () => {
                 <Poster staticBanners={[
                     { c_image: 'paan banner.jpg', title: 'Special Offer', slug: 'pan-corner' },
                     { c_image: 'festival banner.jpg', title: 'Limited Edition', slug: 'festival-treats' },
-                    { c_image: '3.png', title: 'Limited Edition', slug: 'home-made' }
+                    { c_image: '3.jpg', title: 'Limited Edition', slug: 'home-made' }
                 ]} />
 
                 <Products
@@ -186,9 +186,9 @@ const HomePage = () => {
 
                 <Poster
                     staticBanners={[
-                        { c_image: '4.png', title: 'Mega Sale', slug: 'hampers' },
-                        { c_image: '5.png', title: 'New Arrival', slug: 'daily-essentials' },
-                        { c_image: '6.png', title: 'New Arrival', slug: 'biscuits-cookies' }
+                        { c_image: '4.jpg', title: 'Mega Sale', slug: 'hampers' },
+                        { c_image: '5.jpg', title: 'New Arrival', slug: 'daily-essentials' },
+                        { c_image: '6.jpg', title: 'New Arrival', slug: 'biscuits-cookies' }
                     ]}
                 />
 

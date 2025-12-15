@@ -156,8 +156,8 @@ const Sidebar = ({ isOpen }) => {
     // Logo component
     const Logo = () => (
         <a href="/" className="flex items-center shrink-0">
-            <img src={logoImage} alt="Yral Foods Logo" className="h-10 w-auto ml-5" />
-            <span className="ml-2 text-2xl sm:text-3xl lg:text-4xl  font-[Sinerva] font-bold text-gray-800 tracking-tight">YRAL FOODS</span>
+            <img src={logoImage} alt="Yral Foods Logo" className="h-10 w-auto ml-18" />
+            <span className="ml-2 text-2xl sm:text-3xl lg:text-4xl font-['poppins']  font-semibold text-gray-800 tracking-tight">Yral Foods</span>
         </a>
     );
 

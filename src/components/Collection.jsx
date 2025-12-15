@@ -269,35 +269,46 @@ const SpecialProducts = () => {
                         {convertedProducts.map((product) => (
                             <div
                                 key={product.id}
-                                className="bg-white border rounded-lg shadow hover:shadow-lg transition p-2 cursor-pointer"
-                                onClick={() => viewProduct(product.id)}
+                                className="w-full h-64 bg-white border border-gray-200 rounded-lg shadow-sm flex flex-col hover:shadow-lg transition-all duration-300 relative group"
                             >
-                                <div className="h-32 flex items-center justify-center">
+                                {/* Image Area - Clickable to View Product */}
+                                <div
+                                    onClick={() => viewProduct(product.id)}
+                                    className="w-full h-36 flex items-center justify-center p-4 relative cursor-pointer"
+                                >
                                     <img
                                         src={product.image}
                                         alt={product.title}
                                         className="max-w-full max-h-full object-contain"
+                                        loading="lazy"
                                     />
                                 </div>
 
-                                <h3 className="font-bold text-sm mt-2 line-clamp-2">
-                                    {product.title}
-                                </h3>
+                                {/* Content Area */}
+                                <div className="p-3 flex-grow flex flex-col">
+                                    <div className="flex-grow cursor-pointer" onClick={() => viewProduct(product.id)}>
+                                        <h3 className="text-sm font-bold text-gray-800 leading-tight line-clamp-1 break-words font-[Inter]">
+                                            {product.title}
+                                        </h3>
 
-                                <p className="text-xs text-gray-500">
-                                    {product.variants[0].weight}
-                                </p>
+                                        <p className="text-xs text-gray-500 mt-1 font-[Manrope] font-semibold">
+                                            {product.variants[0]?.weight}
+                                        </p>
+                                    </div>
 
-                                <p className="text-lg font-bold text-gray-900 mt-2">
-                                    {currencySymbolMap[currency]}{product.price}
-                                </p>
+                                    {/* Price and Button Row */}
+                                    <div className="flex justify-between items-center mt-3">
+                                        <p className="text-base font-semibold text-gray-900 font-[Manrope]">
+                                            {currencySymbolMap[currency]}{product.price}
+                                        </p>
 
-                                <button
-                                    className="mt-3 w-full border-2 border-orange-500 text-orange-500 
-                                               font-bold py-1 rounded hover:bg-orange-500 hover:text-white"
-                                >
-                                    ADD
-                                </button>
+                                        <button
+                                            className="border-2 cursor-pointer border-[#fe9d42] bg-orange-50 text-[#fe9d42] font-bold py-1.5 px-5 rounded-lg hover:bg-[#fda960] hover:text-white transition-colors text-sm"
+                                        >
+                                            ADD
+                                        </button>
+                                    </div>
+                                </div>
                             </div>
                         ))}
                     </div>
