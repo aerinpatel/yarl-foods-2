@@ -1,0 +1,39 @@
+@import "tailwindcss";
+
+
+@keyframes marquee {
+  0% {
+    transform: translateX(100%);
+  }
+  100% {
+    transform: translateX(-100%);
+  }
+}
+
+.marquee-container {
+  overflow: hidden;
+  height: 20px;
+  align-items: center;
+  justify-items: center;
+  position: relative;
+  white-space: nowrap;
+}
+
+.group:hover .marquee-wrapper {
+  display: inline-flex;
+  align-items: center;
+  gap: 2px;
+  min-width: 100%;
+  animation: marquee 6s linear infinite;
+}
+
+/* Utility to explicitly disable any line-clamp/ellipsis that may be applied globally
+   Use on headings inside cards where we want the full product name to wrap. */
+.no-line-clamp {
+  overflow: visible !important;
+  text-overflow: clip !important;
+  white-space: normal !important;
+  display: block !important;
+  -webkit-line-clamp: initial !important;
+  -webkit-box-orient: initial !important;
+}
