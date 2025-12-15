@@ -181,7 +181,7 @@ const Header = ({ onMenuClick }) => {
 
               <Link to="/" className="flex items-center">
                 <img src={logoImage} alt="Yral Foods Logo" className="h-10 w-auto" />
-                <span className="font-['poppins'] ml-2 font-semibold text-2xl text-gray-900">
+                <span className="ml-2 text-2xl sm:text-3xl lg:text-4xl font-['poppins']  font-semibold text-gray-800 text-gray-900">
                   Yral Foods
                 </span>
               </Link>

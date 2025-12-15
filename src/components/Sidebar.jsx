@@ -156,7 +156,7 @@ const Sidebar = ({ isOpen }) => {
     // Logo component
     const Logo = () => (
         <a href="/" className="flex items-center shrink-0">
-            <img src={logoImage} alt="Yral Foods Logo" className="h-10 w-auto ml-18" />
+            <img src={logoImage} alt="Yral Foods Logo" className="h-10 w-auto ml-0 md:ml-13" />
             <span className="ml-2 text-2xl sm:text-3xl lg:text-4xl font-['poppins']  font-semibold text-gray-800 tracking-tight">Yral Foods</span>
         </a>
     );
@@ -164,7 +164,7 @@ const Sidebar = ({ isOpen }) => {
     return (
         <aside
   onMouseLeave={handleMouseLeave}
-  className={` font-[poppins] fixed top-0 left-0 h-screen w-64 bg-white border-r border-white z-[9999]
+  className={` font-[poppins] fixed top-0 left-0 h-screen w-70 bg-white border-r border-white z-[9999]
               transform transition-transform duration-300 ease-in-out 
               pt-15 md:pt-0
               ${isOpen ? "translate-x-0" : "-translate-x-full"} md:translate-x-0`}

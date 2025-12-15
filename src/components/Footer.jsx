@@ -21,7 +21,7 @@ const Footer = () => {
 
   return (
     <footer className="bg-gray-100 text-gray-700">
-      <div className="container mx-auto px-2 sm:px-4 py-8 sm:py-12">
+      <div className="container mx-auto px-2 sm:pl-10 py-8 sm:py-12">
         {/* --- Desktop View: Grid Layout --- */}
         <div className="hidden md:grid grid-cols-2 lg:grid-cols-6 gap-8">
           {/* Column 1: About */}
@@ -283,6 +283,7 @@ const Footer = () => {
                   with globally trusted standards and carefully sourced
                   ingredients.
                 </p>
+                 <div className="flex text-sm font-['Inter']">Will be Available on<FaApple size={18} className="mx-1 text-gray-500" /> and <FaAndroid size={20} className="mx-1 text-gray-500" /> soon.</div>
               </div>
             )}
           </div>
