@@ -7,7 +7,7 @@ import {
   FaTiktok,
   FaLinkedinIn,
   FaAndroid,
-  FaApple
+  FaApple,
 } from "react-icons/fa";
 import { ChevronDown } from "lucide-react";
 import logoImage from "/logo.png";
@@ -44,7 +44,6 @@ const Footer = () => {
               Indian MRP! Delivering FSSAI-certified products with reliable
               international shipping. Trusted brands, fair pricing, and familiar
               taste—because comfort should travel with you.
-              
             </p>
 
             <div className="flex space-x-4">
@@ -81,7 +80,11 @@ const Footer = () => {
                 <FaLinkedinIn />
               </a>
             </div>
-            <div className="flex text-sm font-['Inter']">Will be Available on<FaApple size={18} className="mx-1 text-gray-500" /> and <FaAndroid size={20} className="mx-1 text-gray-500" /> soon.</div>
+            <div className="flex text-sm font-['Inter']">
+              Will be Available on
+              <FaApple size={18} className="mx-1 text-gray-500" /> and{" "}
+              <FaAndroid size={20} className="mx-1 text-gray-500" /> soon.
+            </div>
           </div>
 
           <div className="hidden md:flex"></div>
@@ -278,12 +281,16 @@ const Footer = () => {
                   </span>
                 </div>
                 <p>
-                  At Yral Foods, we take India’s finest flavours to the world
-                  with unmatched quality and purity. Every product is crafted
-                  with globally trusted standards and carefully sourced
-                  ingredients.
+                  Yral Foods
+Bringing trusted Indian flavours to global homes at an Indian MRP!
+Delivering FSSAI-certified products with reliable international shipping.
+Trusted brands, fair pricing, and familiar taste—because comfort should travel with you.
                 </p>
-                 <div className="flex text-sm font-['Inter']">Will be Available on<FaApple size={18} className="mx-1 text-gray-500" /> and <FaAndroid size={20} className="mx-1 text-gray-500" /> soon.</div>
+                <div className="flex text-sm font-['Inter']">
+                  Will be Available on
+                  <FaApple size={18} className="mx-1 text-gray-500" /> and{" "}
+                  <FaAndroid size={20} className="mx-1 text-gray-500" /> soon.
+                </div>
               </div>
             )}
           </div>
@@ -405,9 +412,7 @@ const Footer = () => {
       </div>
 
       {/* --- New Line Added Here --- */}
-      <div className="text-center py-4 text-sm text-gray-600 font-['Inter'] border-t border-gray-200">
-        
-      </div>
+      <div className="text-center py-4 text-sm text-gray-600 font-['Inter'] border-t border-gray-200"></div>
     </footer>
   );
 };
